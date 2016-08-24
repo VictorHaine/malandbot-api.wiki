@@ -1,5 +1,7 @@
-`/:roboid`
+`/:robbed`
+
 Return the first command on the queue;
+
 
 `/move/:roboid/:direction`
 
